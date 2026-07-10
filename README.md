@@ -4,6 +4,11 @@
 
 By exploiting the particular structure of the SPGR model, a computationally efficient, yet accurate and precise T1 map estimator is derived.
 
+
+![NOVIFAST](https://github.com/gabrll/MRIT1mappingNOVIFAST/assets/49204215/472cf823-1e9e-4586-8b53-cce67d0f8da7)
+
+
+
 ---
 
 ## Table of Contents
