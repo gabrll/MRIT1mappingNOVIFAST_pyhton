@@ -99,7 +99,6 @@ import numpy as np
 from novifast import novifast_1d, NoviOptions
 
 # Signal from a single voxel at different flip angles
-y = np.array([100, 150, 180, 170, 140])
 alpha = np.array([5, 10, 15, 20, 25])  # degrees
 TR = 5.0  # ms
 K_true = 1.0
