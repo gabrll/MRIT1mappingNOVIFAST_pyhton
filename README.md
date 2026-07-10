@@ -9,6 +9,8 @@ By exploiting the particular structure of the SPGR model, a computationally effi
 
 
 
+Ramos-Llordén, G., Vegas-Sánchez-Ferrero, G., Björk, M., Vanhevel, F., Parizel, P. M., San José Estépar, R., den Dekker, A. J., and Sijbers, J. NOVIFAST: a fast algorithm for accurate and precise VFA MRI T1 mapping. IEEE Trans. Med. Imag., 2018. doi:10.1109/TMI.2018.2833288
+
 ---
 
 ## Table of Contents
