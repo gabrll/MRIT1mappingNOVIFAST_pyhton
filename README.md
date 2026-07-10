@@ -100,6 +100,14 @@ from novifast import novifast_1d, NoviOptions
 y = np.array([100, 150, 180, 170, 140])
 alpha = np.array([5, 10, 15, 20, 25])  # degrees
 TR = 5.0  # ms
+K_true = 1.0
+T1_true = 1000.0  # ms
+# Generate signal using SPGR equation: S = K * sin(alpha) * (1 - E1) / (1 - E1 * cos(alpha))
+E1 = np.exp(-TR / T1_true)
+alpha_rad = np.deg2rad(alpha)
+y = K_true * np.sin(alpha_rad) * (1 - E1) / (1 - E1 * np.cos(alpha_rad))    
+np.random.seed(42)
+y = y + 0.01 * np.random.randn(len(y))
 
 # Run with default options
 K, T1 = novifast_1d(y, alpha, TR)
