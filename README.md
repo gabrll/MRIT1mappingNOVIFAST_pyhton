@@ -1,15 +1,15 @@
 # NOVIFAST Python Package
 
-**NOVIFAST**: A novel, fast, NLLS-based algorithm specifically tailored to Variable Flip Angle (VFA) SPGR T1 mapping.
+**NOVIFAST**: NOVIFAST: a fast algorithm for accurate and precise VFA MRI T1 mapping.
 
 By exploiting the particular structure of the SPGR model, a computationally efficient, yet accurate and precise MRI T1 map estimator is derived.
 
+Ramos-Llordén, G., Vegas-Sánchez-Ferrero, G., Björk, M., Vanhevel, F., Parizel, P. M., San José Estépar, R., den Dekker, A. J., and Sijbers, J. NOVIFAST: a fast algorithm for accurate and precise VFA MRI T1 mapping. IEEE Trans. Med. Imag., 2018. doi:10.1109/TMI.2018.2833288
 
 ![NOVIFAST](https://github.com/gabrll/MRIT1mappingNOVIFAST/assets/49204215/472cf823-1e9e-4586-8b53-cce67d0f8da7)
 
 
 
-Ramos-Llordén, G., Vegas-Sánchez-Ferrero, G., Björk, M., Vanhevel, F., Parizel, P. M., San José Estépar, R., den Dekker, A. J., and Sijbers, J. NOVIFAST: a fast algorithm for accurate and precise VFA MRI T1 mapping. IEEE Trans. Med. Imag., 2018. doi:10.1109/TMI.2018.2833288
 
 ---
 
